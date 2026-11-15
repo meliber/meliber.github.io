@@ -60,10 +60,13 @@ Most lots have exactly one frontage. The rest are settled by rules, applied to e
 
 1. **Large parcels** (over an area threshold, default 1600 m²) are usually parks, reserves or future development parcels, not house lots: skipped.
 2. **No frontage on the run's street**, and frontage on at most one other street: skipped.
-3. **Frontage on more than one street** (a corner lot, for example). If the lot is the **seed**, the user picks the street; the front edge on that street is then found by rule 4, like any other lot. Any other lot in the run (a lot found as the next parcel, Step 2) is addressed on the **seed's street** if that street is among the ones its rays found; otherwise the run **stops** there.
+3. **Frontage on more than one street.** If the lot is the **seed**, the user picks the street; the front edge on that street is then found by rule 4, like any other lot. Any other lot in the run (a lot found as the next parcel, Step 2):
+   - faces the run's street and another street whose frontage is within a set angle of it (default under **45°**): a **through-lot** backing onto another road, addressed on the run's street;
+   - faces them at that angle or more: a **corner lot**, addressed on the street with the **shorter** frontage (each street's longest edge compared), since the narrow side is the front and the long side the flank. If that is not the run's street, the lot is **skipped** and counted as a gap; if the two lengths are within a set ratio of each other (default **10%**), the user is asked;
+   - does not face the run's street but faces several others: the run **stops** there.
 4. **Several edges on the same street.** If they spread widely (default **45°** or more), the street bends around the lot and the **shortest** edge is the front. Otherwise the front is a curve split into pieces, and the piece **most parallel to the street** is the front. An exact tie is asked.
 
-![A corner lot where Birch Avenue meets Cedar Lane, with frontage on both streets; met on a Birch Avenue run, its address point is numbered 2 on Birch Avenue](/images/greenfield-fig3-corner-lot.svg "Figure 4. A corner lot faces Birch Avenue and Cedar Lane. Met on a Birch Avenue run, it takes the run's street: 2 Birch Avenue. As the seed, the user would pick the street.")
+![A corner lot where Birch Avenue meets Cedar Lane, with 13 m of frontage on Birch Avenue and 23 m on Cedar Lane; its address point is numbered 2 on Birch Avenue](/images/greenfield-fig3-corner-lot.svg "Figure 4. Corner rule: the frontages meet at 90°, and 13 m on Birch Avenue is shorter than 23 m on Cedar Lane, so the lot is 2 Birch Avenue. A Cedar Lane run skips it.")
 
 ![Two lots. (a) A street bends around a lot, so a 9.5 m edge and a 14 m edge face the same street at right angles; the shorter 9.5 m edge is the front. (b) A lot's front is split into pieces at 0 and 20 degrees to the street; piece A, parallel to the street, is the front](/images/greenfield-fig4-same-street-edges.svg "Figure 5. Same-street rule: (a) the street wraps around the lot, so the shortest edge wins; (b) the front is split into pieces, so the piece most parallel to the street wins.")
 
@@ -121,6 +124,7 @@ A process that silently guesses is worse than one that asks. Whenever the rules 
 | `street` | the seed lot has frontage on more than one street |  |
 | `replace` | this side of the street already has addresses | no |
 | `direction` | which way the numbers run along the street | forward |
+| `street:<lot>` | a corner lot's two frontages are within 10% of each other in length |  |
 | `tie:<lot>` | two edges tie exactly on the edge rules |  |
 | `coefficient` | a gap appears before the coefficient is known |  |
 | `confirm` | write the planned addresses |  |

@@ -77,6 +77,9 @@ for i, x in enumerate(range(144, 304, 16), start=6):
 lot("X-oak-pine", box(304, 10, 318, 40))
 lot("N-after-oak", box(330, 10, 344, 40))
 
+# Corner lot with nearly equal frontages (15 m on Quince St, 16 m on Rowan Rd): asked
+lot("Q-near-tie", box(710, 10, 725, 26))
+
 # Separate check: a lot wrapped by an L-shaped street (rule 5, street bends around the lot)
 lot("E-wrapped", box(570, 75, 590, 90))             # 20 m top edge, 15 m east edge
 
@@ -94,6 +97,8 @@ streets = layer("LineString",
                     (["Pine Way"], line((300, 50), (325, 50))),
                     (["Birch Avenue"], line((170, -60), (320, -60))),
                     (["Elm Bend"], line((500, 100), (600, 100), (600, 0))),
+                    (["Quince St"], line((700, 0), (800, 0))),
+                    (["Rowan Rd"], line((700, 0), (700, 100))),
                     (["Split Road"], line((0, -300), (50, -300))),          # two pieces with a gap
                     (["Split Road"], line((60, -300), (100, -300))),
                 ])
@@ -117,11 +122,28 @@ check("curved front: ring vertices -> edges", (len(ring) - 1, len(ga.normalised_
 
 sub = ga.Subdivision(parcels, streets)
 p = ga.Prompter()
-several = "faces several streets: run street kept"
-check("corner lot on a Maple run -> Maple", sub.front_on(fid["S-corner-cedar"], "Maple Street", p)[1],
-      several)
-check("corner lot on a Cedar run -> Cedar", sub.front_on(fid["S-corner-cedar"], "Cedar Lane", p)[1],
-      several)
+several = "through-lot: run street kept"
+check("corner lot, shorter side on Cedar: skipped on a Maple run",
+      sub.front_on(fid["S-corner-cedar"], "Maple Street", p), (None, "corner lot, addressed on Cedar Lane"))
+check("same corner lot on a Cedar run -> Cedar", sub.front_on(fid["S-corner-cedar"], "Cedar Lane", p)[1],
+      "corner lot: shorter frontage on the run street")
+check("corner lot, shorter side on Maple -> Maple", sub.front_on(fid["N1-seed-corner"], "Maple Street", p)[1],
+      "corner lot: shorter frontage on the run street")
+check("seed is not subject to the corner test",
+      sub.front_on(fid["S-corner-cedar"], "Maple Street", p, seed=True)[1], "seed: street picked by the user")
+q = fid["Q-near-tie"]
+try:
+    sub.front_on(q, "Quince St", p)
+    asked = None
+except ga.Unanswered as e:
+    asked = str(e)
+check("near-tie corner lot is asked", asked, f"street:{q}")
+check("near-tie answered: other street -> skipped",
+      sub.front_on(q, "Quince St", ga.Prompter({f"street:{q}": "Rowan Rd"}))[1],
+      "corner lot, addressed on Rowan Rd (chosen)")
+check("near-tie answered: run street -> kept",
+      sub.front_on(q, "Quince St", ga.Prompter({f"street:{q}": "Quince St"}))[1],
+      "corner lot: run street chosen")
 check("one other street only -> skipped", sub.front_on(fid["S-cedar-only"], "Maple Street", p)[1],
       "no frontage on Maple Street")
 try:

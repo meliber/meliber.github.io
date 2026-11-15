@@ -4,9 +4,10 @@ Numbers one side of a street per run, from a seed lot and a seed number:
 
 1. frontage: a ray from each normalised parcel edge; the edge is a front only if
    the first thing the ray hits is a named street;
-2. parcel rules: large parcels; a lot facing several streets takes the run's street
-   (the user picks it for the seed; the side ends at a lot not facing it); several
-   edges on one street;
+2. parcel rules: large parcels; a lot facing several streets: the user picks the
+   seed's street, a through-lot keeps the run's street, a corner lot goes to the
+   street with the shorter frontage (skipped if that is another street), and the
+   side ends at a lot not facing the run's street; several edges on one street;
 3. side of the street: sign of the 2D cross product against the nearest street segment;
 4. the first side is walked lot to lot (+conventional_increment when lots share an
    edge, a measured gap otherwise); the other side is numbered against it by measure;
@@ -45,6 +46,8 @@ class Settings:
     merge_deg: float = 10.0    # merge consecutive pieces turning less than this ...
     short_deg: float = 45.0    # ... or less than this next to a piece shorter than short_m
     short_m: float = 2.0
+    corner_deg: float = 45.0   # frontages on two streets this far apart: corner lot
+    corner_tie: float = 0.10   # corner frontages within this ratio of each other: ask
     spread_deg: float = 45.0   # edges on one street this far apart: the street bends
     shared_m: float = 0.5      # common boundary that makes two lots adjacent
     on_line_m: float = 0.01    # closer than this to the street line: no side
@@ -253,10 +256,11 @@ class Subdivision:
         return street[1], street[2].nearestPoint(origin).asPoint()
 
     # parcel rules
-    def front_on(self, fid, street, prompter):
+    def front_on(self, fid, street, prompter, seed=False):
         """(frontage addressing lot `fid` on `street`, reason), or (None, why not).
 
         Raises EndOfSide if the lot faces several streets and `street` is not one of them.
+        The seed's street was picked by the user, so the corner test does not apply to it.
         """
         if self.parcels[fid].area() > self.s.max_lot_m2:
             return None, "large parcel"
@@ -267,7 +271,24 @@ class Subdivision:
                 raise EndOfSide(f"lot {fid} faces {' and '.join(sorted(names))}, not {street}")
             return None, f"no frontage on {street}"
         on = [f for f in fronts if f.street == street]
-        why = "single frontage" if len(names) == 1 else "faces several streets: run street kept"
+        why = ("single frontage" if len(names) == 1 else
+               "seed: street picked by the user" if seed else "through-lot: run street kept")
+        main = max(on, key=lambda f: f.length)
+        for other in sorted(names - {street}) if not seed else []:
+            o = max((f for f in fronts if f.street == other), key=lambda f: f.length)
+            if _angle(main.direction, o.direction) < self.s.corner_deg:
+                continue                                   # through-lot
+            if abs(main.length / o.length - 1) <= self.s.corner_tie:
+                pick = prompter.ask(f"street:{fid}", f"Corner lot {fid}: {main.length:.1f} m on "
+                                    f"{street}, {o.length:.1f} m on {other}. Address it on?",
+                                    {street: street, other: other})
+                if pick != street:
+                    return None, f"corner lot, addressed on {other} (chosen)"
+                why = "corner lot: run street chosen"
+            elif o.length < main.length:
+                return None, f"corner lot, addressed on {other}"
+            else:
+                why = "corner lot: shorter frontage on the run street"
         if len(on) == 1:
             return on[0], why
         if max(_angle(p.direction, q.direction) for p in on for q in on) >= self.s.spread_deg:
@@ -450,7 +471,7 @@ def _run(parcels, streets, addresses, seed_fid, seed_number, street, prompter, s
     if street not in names:
         raise ValueError(f"seed lot {seed_fid} has no frontage on {street}")
     ends = sub.line(street).asPolyline()
-    front, why = sub.front_on(seed_fid, street, prompter)
+    front, why = sub.front_on(seed_fid, street, prompter, seed=True)
     if front is None:
         raise ValueError(f"seed lot {seed_fid} cannot be addressed on {street}: {why}")
     side = sub.side(street, front.mid)

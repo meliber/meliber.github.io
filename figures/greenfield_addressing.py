@@ -207,11 +207,13 @@ def fig_corner_lot():
     s.line([(190, 95), (190, 62)], FRONT, 2.5, marker="arrF")
     s.line([(125, 210), (92, 210)], FRONT, 2.5, marker="arrF")
     s.line([(125, 95), (255, 95)], CHOSEN, 6)
+    s.text(190, 120, "13 m", size=13, anchor="middle", weight="700")
+    s.text(140, 214, "23 m", size=13, weight="700", angle=-90)
     s.address(190, 210, 2, dx=10, dy=5)
-    s.text(270, 360, "Frontages on two streets, Birch Avenue and Cedar Lane:", size=13, weight="600")
-    s.text(270, 380, "as the seed, the user picks the street; met on a run,", size=13)
-    s.text(270, 398, "the lot takes the run's street if it faces it, else the run stops.", size=13)
-    s.text(270, 416, "Here, on a Birch Avenue run: 2 Birch Avenue.", size=13, fill=CHOSEN,
+    s.text(270, 360, "Frontages on two streets meeting at ≥ 45°: a corner lot.", size=13, weight="600")
+    s.text(270, 380, "Addressed on the street with the SHORTER frontage;", size=13)
+    s.text(270, 398, "a run on the other street skips it.", size=13)
+    s.text(270, 416, "Here: 2 Birch Avenue; a Cedar Lane run skips it.", size=13, fill=CHOSEN,
            weight="600")
     s.legend(560, 150, [("front", "frontage ray"), ("chosen", "address street edge"),
                         ("address", "address point")])
