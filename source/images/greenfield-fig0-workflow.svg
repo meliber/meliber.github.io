@@ -1,0 +1,36 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 300' width='900' height='300'>
+<defs><marker id='arr' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1f2933'/></marker><marker id='arrS' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#0b8fb0'/></marker><marker id='arrF' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#e09a00'/></marker><marker id='arrB' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#d93a24'/></marker></defs>
+<rect width='900' height='300' fill='#ffffff'/>
+<rect x='15' y='60' width='108' height='70' rx='10' fill='#eef3fd' stroke='#2f5fd0' stroke-width='1.6'/>
+<text x='69.0' y='90.5' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>seed lot,</text>
+<text x='69.0' y='107.5' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>number, street</text>
+<rect x='137' y='60' width='108' height='70' rx='10' fill='#eef3fd' stroke='#2f5fd0' stroke-width='1.6'/>
+<text x='191.0' y='90.5' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>scope?</text>
+<text x='191.0' y='107.5' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>(spatial filter)</text>
+<rect x='259' y='60' width='108' height='70' rx='10' fill='#eef3fd' stroke='#2f5fd0' stroke-width='1.6'/>
+<text x='313.0' y='90.5' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>seed frontage</text>
+<text x='313.0' y='107.5' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>→ street?, side</text>
+<rect x='381' y='60' width='108' height='70' rx='10' fill='#eef3fd' stroke='#2f5fd0' stroke-width='1.6'/>
+<text x='435.0' y='90.5' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>replace?</text>
+<text x='435.0' y='107.5' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>(if addressed)</text>
+<rect x='503' y='60' width='108' height='70' rx='10' fill='#eef3fd' stroke='#2f5fd0' stroke-width='1.6'/>
+<text x='557.0' y='99.0' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>direction?</text>
+<rect x='625' y='60' width='108' height='70' rx='10' fill='#eef3fd' stroke='#2f5fd0' stroke-width='1.6'/>
+<text x='679.0' y='90.5' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>other side</text>
+<text x='679.0' y='107.5' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>addressed?</text>
+<rect x='745' y='60' width='140' height='70' rx='10' fill='#eef3fd' stroke='#2f5fd0' stroke-width='1.6'/>
+<text x='815.0' y='82.0' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>plan →</text>
+<text x='815.0' y='99.0' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>confirm?</text>
+<text x='815.0' y='116.0' font-size='12' fill='#1f2933' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>→ write</text>
+<polyline points='123.0,95.0 137.0,95.0' fill='none' stroke='#1f2933' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' opacity='1' marker-end='url(#arr)'/>
+<polyline points='245.0,95.0 259.0,95.0' fill='none' stroke='#1f2933' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' opacity='1' marker-end='url(#arr)'/>
+<polyline points='367.0,95.0 381.0,95.0' fill='none' stroke='#1f2933' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' opacity='1' marker-end='url(#arr)'/>
+<polyline points='489.0,95.0 503.0,95.0' fill='none' stroke='#1f2933' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' opacity='1' marker-end='url(#arr)'/>
+<polyline points='611.0,95.0 625.0,95.0' fill='none' stroke='#1f2933' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' opacity='1' marker-end='url(#arr)'/>
+<polyline points='733.0,95.0 745.0,95.0' fill='none' stroke='#1f2933' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' opacity='1' marker-end='url(#arr)'/>
+<text x='679.0' y='170.0' font-size='12.5' fill='#0b8fb0' text-anchor='middle' font-weight='600' font-family='Inter, Helvetica, Arial, sans-serif'>no → WALK lot to lot</text>
+<text x='679.0' y='190.0' font-size='12.5' fill='#c8174a' text-anchor='middle' font-weight='600' font-family='Inter, Helvetica, Arial, sans-serif'>yes → number by MEASURE</text>
+<text x='20.0' y='240.0' font-size='12.5' fill='#1f2933' text-anchor='start' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>Every lot on the way: frontage rays → parcel rules (area, run street, several streets, same-street edges).</text>
+<text x='20.0' y='262.0' font-size='12.5' fill='#1f2933' text-anchor='start' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>Rules cannot decide → ask the user. Unanswered → stop, nothing written.</text>
+<text x='20.0' y='284.0' font-size='12.5' fill='#6b7785' text-anchor='start' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>street? only if the seed faces several streets; replace? only if this side already has addresses.</text>
+</svg>

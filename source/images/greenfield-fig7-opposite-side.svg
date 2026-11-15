@@ -1,0 +1,77 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 360' width='900' height='360'>
+<defs><marker id='arr' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1f2933'/></marker><marker id='arrS' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#0b8fb0'/></marker><marker id='arrF' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#e09a00'/></marker><marker id='arrB' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#d93a24'/></marker></defs>
+<rect width='900' height='360' fill='#ffffff'/>
+<polyline points='30.0,180.0 880.0,180.0' fill='none' stroke='#e3efe9' stroke-width='20' stroke-linecap='butt' stroke-linejoin='round' opacity='1'/>
+<polyline points='30.0,180.0 880.0,180.0' fill='none' stroke='#1f9e74' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='1'/>
+<polyline points='60.0,194.0 60.0,200.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1'/>
+<text x='60.0' y='214.0' font-size='11' fill='#6b7785' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>0 m</text>
+<polyline points='193.3,194.0 193.3,200.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1'/>
+<text x='193.3' y='214.0' font-size='11' fill='#6b7785' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>20 m</text>
+<polyline points='326.7,194.0 326.7,200.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1'/>
+<text x='326.7' y='214.0' font-size='11' fill='#6b7785' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>40 m</text>
+<polyline points='460.0,194.0 460.0,200.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1'/>
+<text x='460.0' y='214.0' font-size='11' fill='#6b7785' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>60 m</text>
+<polyline points='593.3,194.0 593.3,200.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1'/>
+<text x='593.3' y='214.0' font-size='11' fill='#6b7785' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>80 m</text>
+<polyline points='726.7,194.0 726.7,200.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1'/>
+<text x='726.7' y='214.0' font-size='11' fill='#6b7785' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>100 m</text>
+<polyline points='860.0,194.0 860.0,200.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1'/>
+<text x='860.0' y='214.0' font-size='11' fill='#6b7785' text-anchor='middle' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>120 m</text>
+<text x='864.0' y='230.0' font-size='11.5' fill='#6b7785' text-anchor='end' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>measure along the street →</text>
+<polyline points='93.3,92.0 93.3,180.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='93.3' cy='92.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='87.3' y='80.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>3</text>
+<polyline points='173.3,92.0 173.3,180.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='173.3' cy='92.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='167.3' y='80.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>7</text>
+<polyline points='253.3,92.0 253.3,180.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='253.3' cy='92.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='247.3' y='80.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>11</text>
+<polyline points='333.3,92.0 333.3,180.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='333.3' cy='92.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='327.3' y='80.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>15</text>
+<polyline points='413.3,92.0 413.3,180.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='413.3' cy='92.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='407.3' y='80.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>19</text>
+<polyline points='493.3,92.0 493.3,180.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='493.3' cy='92.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='487.3' y='80.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>23</text>
+<polyline points='573.3,92.0 573.3,180.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='573.3' cy='92.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='567.3' y='80.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>27</text>
+<polyline points='653.3,92.0 653.3,180.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='653.3' cy='92.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='647.3' y='80.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>31</text>
+<polyline points='733.3,92.0 733.3,180.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='733.3' cy='92.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='727.3' y='80.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>35</text>
+<polyline points='813.3,92.0 813.3,180.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='813.3' cy='92.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='807.3' y='80.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>39</text>
+<text x='30.0' y='60.0' font-size='13' fill='#1f2933' text-anchor='start' font-weight='600' font-family='Inter, Helvetica, Arial, sans-serif'>reference side (walked first): odd</text>
+<polyline points='113.3,180.0 113.3,268.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='113.3' cy='268.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='105.3' y='296.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>4</text>
+<polyline points='193.3,180.0 193.3,268.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='193.3' cy='268.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='185.3' y='296.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>8</text>
+<polyline points='273.3,180.0 273.3,268.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='273.3' cy='268.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='265.3' y='296.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>12</text>
+<polyline points='353.3,180.0 353.3,268.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='353.3' cy='268.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='345.3' y='296.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>16</text>
+<polyline points='433.3,180.0 433.3,268.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='433.3' cy='268.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='425.3' y='296.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>20</text>
+<polyline points='606.7,180.0 606.7,268.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='606.7' cy='268.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='598.7' y='296.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>28</text>
+<text x='594.7' y='252.0' font-size='12' fill='#c8174a' text-anchor='end' font-weight='600' font-family='Inter, Helvetica, Arial, sans-serif'>22–26 skipped:</text>
+<text x='594.7' y='267.0' font-size='12' fill='#c8174a' text-anchor='end' font-weight='600' font-family='Inter, Helvetica, Arial, sans-serif'>odd 27 is behind</text>
+<polyline points='700.0,180.0 700.0,268.0' fill='none' stroke='#6b7785' stroke-width='1' stroke-linecap='round' stroke-linejoin='round' opacity='1' stroke-dasharray='2 3'/>
+<circle cx='700.0' cy='268.0' r='6' fill='#f29d1f' stroke='#ffffff' stroke-width='1.5'/>
+<text x='692.0' y='296.0' font-size='14' fill='#1f2933' text-anchor='start' font-weight='700' font-family='Inter, Helvetica, Arial, sans-serif'>32</text>
+<text x='30.0' y='330.0' font-size='12.5' fill='#1f2933' text-anchor='start' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>this side, by measure: the smallest even number above the previous one AND above every odd number behind it,</text>
+<text x='30.0' y='348.0' font-size='12.5' fill='#1f2933' text-anchor='start' font-weight='400' font-family='Inter, Helvetica, Arial, sans-serif'>and below every odd number ahead of it.</text>
+</svg>
