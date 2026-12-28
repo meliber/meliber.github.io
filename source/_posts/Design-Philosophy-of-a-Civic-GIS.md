@@ -1,5 +1,5 @@
 ---
-title: "Design Philosophy of a Civic GIS: Eight Principles for a System of Record"
+title: Design Philosophy of a Civic GIS
 date: 2026-12-27 10:00:00
 tags:
   - GIS
