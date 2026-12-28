@@ -1,0 +1,54 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 400' width='760' height='400' font-family='Inter, Helvetica, Arial, sans-serif'>
+<defs>
+<marker id='arr' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1f2933'/></marker>
+</defs>
+<rect width='760' height='400' fill='#ffffff'/>
+
+<!-- titles -->
+<text x='190' y='26' font-size='14' font-weight='600' fill='#1f2933' text-anchor='middle'>2019: permit issued</text>
+<text x='570' y='26' font-size='14' font-weight='600' fill='#1f2933' text-anchor='middle'>Later: Plan 2045 registered</text>
+
+<!-- streets -->
+<g>
+<line x1='30' y1='318' x2='350' y2='318' stroke='#e3efe9' stroke-width='26'/>
+<line x1='30' y1='318' x2='350' y2='318' stroke='#1f9e74' stroke-width='3' stroke-linecap='round'/>
+<text x='190' y='348' font-size='13' font-weight='600' fill='#1f9e74' text-anchor='middle'>Elm Street</text>
+<line x1='410' y1='318' x2='730' y2='318' stroke='#e3efe9' stroke-width='26'/>
+<line x1='410' y1='318' x2='730' y2='318' stroke='#1f9e74' stroke-width='3' stroke-linecap='round'/>
+<text x='570' y='348' font-size='13' font-weight='600' fill='#1f9e74' text-anchor='middle'>Elm Street</text>
+</g>
+
+<!-- before: one lot -->
+<rect x='60' y='70' width='260' height='225' fill='#f7f9fb' stroke='#1f2933' stroke-width='2'/>
+<text x='190' y='95' font-size='13' fill='#1f2933' text-anchor='middle'>Lot 12, Plan 1001 · active</text>
+<circle cx='190' cy='280' r='6' fill='#0b8fb0'/>
+<text x='190' y='265' font-size='12' fill='#0b8fb0' text-anchor='middle'>120 Elm St · active</text>
+<polygon points='250,140 259,150 250,160 241,150' fill='#d93a24'/>
+<text x='250' y='180' font-size='12' fill='#d93a24' text-anchor='middle'>permit point</text>
+
+<!-- arrow between panels -->
+<line x1='338' y1='190' x2='392' y2='190' stroke='#1f2933' stroke-width='2' marker-end='url(#arr)'/>
+
+<!-- after: old lot historic, two new lots -->
+<rect x='432' y='62' width='276' height='241' fill='none' stroke='#9aa5ae' stroke-width='2' stroke-dasharray='6 5'/>
+<rect x='440' y='70' width='130' height='225' fill='#f7f9fb' stroke='#1f2933' stroke-width='2'/>
+<rect x='570' y='70' width='130' height='225' fill='#f7f9fb' stroke='#1f2933' stroke-width='2'/>
+<text x='570' y='54' font-size='12' fill='#7b8791' text-anchor='middle'>dashed: Lot 12, Plan 1001 · historic (kept)</text>
+<text x='505' y='95' font-size='13' fill='#1f2933' text-anchor='middle'>Lot 1 · active</text>
+<text x='635' y='95' font-size='13' fill='#1f2933' text-anchor='middle'>Lot 2 · active</text>
+
+<circle cx='570' cy='280' r='6' fill='#ffffff' stroke='#9aa5ae' stroke-width='2'/>
+<text x='570' y='240' font-size='12' fill='#7b8791' text-anchor='middle' stroke='#f7f9fb' stroke-width='5' paint-order='stroke'>120 · historic</text>
+<line x1='570' y1='246' x2='570' y2='272' stroke='#9aa5ae' stroke-width='1' stroke-dasharray='2 2'/>
+<circle cx='505' cy='280' r='6' fill='#0b8fb0'/>
+<text x='505' y='265' font-size='12' fill='#0b8fb0' text-anchor='middle'>118 · active</text>
+<circle cx='635' cy='280' r='6' fill='#0b8fb0'/>
+<text x='635' y='265' font-size='12' fill='#0b8fb0' text-anchor='middle'>122 · active</text>
+
+<polygon points='630,140 639,150 630,160 621,150' fill='#d93a24'/>
+<text x='630' y='180' font-size='12' fill='#d93a24' text-anchor='middle'>same point:</text>
+<text x='630' y='196' font-size='12' fill='#d93a24' text-anchor='middle'>now reads Lot 2</text>
+
+<!-- note -->
+<text x='380' y='385' font-size='12' fill='#5b6670' text-anchor='middle'>Nothing about the permit was edited. Its parcel is re-read from the current fabric; the old lot and address stay as history.</text>
+</svg>
