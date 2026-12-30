@@ -21,7 +21,7 @@ A land information system usually holds the following information:
 - **Buildings and facilities.** These are developed under the provisions of permits.
 - **Civic addresses.** Addresses are assigned to buildings and facilities.
 
-This post discuss design principles for keeping all of these records in a GIS so that all data could be validated by spatial relationship.
+This post discusses design principles for keeping all of these records in a GIS so that all data could be validated by spatial relationship.
 
 ---
 
