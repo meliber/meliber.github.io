@@ -21,7 +21,7 @@ A land information system usually holds the following information:
 - **Buildings and facilities.** These are developed under the provisions of permits.
 - **Civic addresses.** Addresses are assigned to buildings and facilities.
 
-This post sets out eight design principles for keeping all of these records in one system, then shows what that makes possible within a single assessment parcel.
+This post discuss design principles for keeping all of these records in a GIS so that all data could be validated by spatial relationship.
 
 ---
 
@@ -71,8 +71,6 @@ Where a thing is decides much of what it belongs to. If an answer can be worked 
 
 The parcel a permit lies in, the addresses and survey lots inside an assessment parcel, the parcel a building stands on: all are answered from location, every time they are asked.
 
-Address datasets often carry area attributes: neighbourhood, ward, school division, snow-plow zone. Each can be read from a boundary map, and a stored copy is wrong the first time a boundary moves. Drop them.
-
 ### 5. Store a link only when location can't decide it
 
 Some relationships are judgements: which permit built this house, which building an address belongs to. Location suggests an answer but cannot settle it. Those links are stored, and a person's decision outranks the computer's guess.
@@ -94,8 +92,6 @@ A permit keyed to an address or a parcel loses its place when the label changes.
 ![Two panels. Left, 2019: a single lot, Lot 12 Plan 1001, with address 120 Elm St and a permit point. Right, after Plan 2045 is registered: the old lot is dashed and historic, two new lots 1 and 2 have addresses 118 and 122, the old address 120 is historic, and the same permit point now reads Lot 2](/images/civic-gis-fig2-permit-survives-subdivision.svg "Figure 2. The permit is never edited. After the subdivision, the same point reads the new lot; the old lot and address remain as history.")
 
 So every permit has a point, and the system refuses a permit without one.
-
-Permits migrated from older systems often arrive without a location. The rule should still apply from the first day to every new or changed permit; the old ones are placed as a task, not waved through. Most can be placed automatically, from their address text or from related permits at the same site (a parent or follow-up permit), with a note in each permit's history saying how. The rest go on a list for staff. Missing locations are not "how the data is". They are a defect the system of record exists to fix.
 
 The address on a permit is still kept, but as **text, as written on the application**. Expect a fair share of it to match no address record exactly: other spellings, unit numbers, historic addresses. Text keeps that evidence without pretending it is a link.
 
